@@ -72,11 +72,11 @@ exec dwm
 
 # 如何使用
 ## 基础使用
-<kbd>Alt</kbd> + <kbd>1</kbd>...<kbd>9</kbd>    切换标签1...9.
-<kbd>Alt</kbd> + <kbd>Tab</kbd> 切换回上一个标签
-<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1</kbd>...<kbd>9</kbd> 将当前活动窗口移至1...9标签
-<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>1</kbd>...<kbd>9</kbd> 允许或取消当前活动窗口1...9标签页中显示
-<kbd>Alt</kbd> + <kbd>p</kbd> 启动dmenu
-<kbd>Alt</kbd> + <kbd>Enter</kbd> 启动终端（默认是ts终端，如果没有安装则不会启动，也可在配置文件中指定终端）
+<kbd>Alt</kbd> + <kbd>1</kbd>...<kbd>9</kbd>    切换标签1...9<p>
+<kbd>Alt</kbd> + <kbd>Tab</kbd> 切换回上一个标签<p>
+<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1</kbd>...<kbd>9</kbd> 将当前活动窗口移至1...9标签<p>
+<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>1</kbd>...<kbd>9</kbd> 允许或取消当前活动窗口1...9标签页中显示<p>
+<kbd>Alt</kbd> + <kbd>p</kbd> 启动dmenu<p>
+<kbd>Alt</kbd> + <kbd>Enter</kbd> 启动终端（默认是ts终端，如果没有安装则不会启动，也可在配置文件中指定终端）<p>
 <kbd>Alt</kbd> + <kbd>t</kbd> 
 # 如何自定义配置
