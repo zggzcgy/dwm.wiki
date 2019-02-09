@@ -1,11 +1,19 @@
 Welcome to the DWM wiki!
 # 如何安装
-将代码下载到本地，使用`root`权限编译安装
-```
-git clone https://github.com/zggzcgy/DWM.git
-cd DWM
-make && sudo make install
-```
+1. 将代码下载到本地
+    ```
+    git clone https://github.com/zggzcgy/DWM.git
+    cd DWM
+    ```
+2. 使用默认配置
+>默认配置使用1-9作为标签名称，<kbd>Alt</kbd>键作为控制键
+
+        cp config.def.h config.h
+
+4. 使用`root`权限编译安装
+
+        make && sudo make install
+
 # 如何启动
 >这里假设你已经安装Xorg服务
 
@@ -63,5 +71,12 @@ exec dwm
 
 
 # 如何使用
-
+## 基础使用
+<kbd>Alt</kbd> + <kbd>1</kbd>...<kbd>9</kbd>    切换标签1...9.
+<kbd>Alt</kbd> + <kbd>Tab</kbd> 切换回上一个标签
+<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1</kbd>...<kbd>9</kbd> 将当前活动窗口移至1...9标签
+<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>1</kbd>...<kbd>9</kbd> 允许或取消当前活动窗口1...9标签页中显示
+<kbd>Alt</kbd> + <kbd>p</kbd> 启动dmenu
+<kbd>Alt</kbd> + <kbd>Enter</kbd> 启动终端（默认是ts终端，如果没有安装则不会启动，也可在配置文件中指定终端）
+<kbd>Alt</kbd> + <kbd>t</kbd> 
 # 如何自定义配置
